@@ -12,7 +12,7 @@ UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-27: ord
 try - except UnicodeEncodeError
 
 ***
-
+`
 [kerem@leylek TwitterBigDataProject]$ ./searchHashTag.py
 Traceback (most recent call last):
   File "./searchHashTag.py", line 7, in <module>
@@ -28,5 +28,5 @@ Traceback (most recent call last):
   File "/usr/lib/python2.7/site-packages/twitter/api.py", line 3482, in _Encode
     return unicode(s).encode('utf-8')
 UnicodeDecodeError: 'ascii' codec can't decode byte 0xc4 in position 4: ordinal not in range(128)
-
+`
 
